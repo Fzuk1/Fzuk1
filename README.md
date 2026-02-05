@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## Hey there 👋
+- 🔭 I’m currently working on different small projects.
+- 🌱 I’m currently learning C.
 <!--
 **Fzuk1/Fzuk1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
